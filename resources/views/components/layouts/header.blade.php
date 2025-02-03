@@ -4,7 +4,7 @@
         <div class="splide__track">
             <ul class="z-0 splide__list">
                 <li class="relative splide__slide" style="width:100%!important;">
-                    <div class="md:mx-auto h-[200px] md:h-[300px] bg-fixed bg-contain bg-repeat-x bg-[url('http://localhost:8000/static/img/halaman1.jpeg')] md:bg-[url('https://simkepegawaianrs.najjohotels.com/static/img/halaman.jpeg')] ">
+                    <div class="md:mx-auto h-[200px] md:h-[300px] bg-fixed bg-contain bg-repeat-x bg-[url('http://https://rsud-malangbong.garutkab.go.id/static/img/halaman1.jpeg')] md:bg-[url('https://simkepegawaianrs.najjohotels.com/static/img/halaman.jpeg')] ">
                         <div class="container flex items-center justify-center h-full px-10">
                             {{-- <div class="absolute right-0 transform -translate-y-1/2 top-2/3">
                                 <img src="/static/img/dirut.png" class="lg:-mt-20 mt-52 lg:w-[230px] w-[160px] lg:h-[300px]" alt="direktur">
