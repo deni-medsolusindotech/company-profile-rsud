@@ -1,7 +1,7 @@
 <div class="container mx-auto animate__animated animate__fadeInUp">
     <nav x-data="{ isOpen: false }" @keydown.escape="isOpen = false"
         class="flex flex-wrap items-center justify-between px-10 py-2 shadow-xl lg:bg-green-600 lg:py-0">
-        <div class="grid w-full grid-cols-1 gap-8  lg:hidden">
+        <div class="grid w-full grid-cols-1 gap-8 lg:hidden">
             <div>
                 <a href="/" class="float-left">
                     <img src="/static/img/logo.png" loading="lazy" alt="logo" class="float-left w-[50px] h-[45px]">
@@ -41,7 +41,7 @@
                 <!--Hoverable Link-->
                 <li x-data="{ isdropdownOpen: false }" class="static pb-1 text-left hover:text-white lg:pb-0">
                     <a @click="isdropdownOpen = !isdropdownOpen" href="#"
-                        class="relative inline-block w-full py-3 text-xs font-semibold text-green-700 border-b lg:py-5 lg:py-0 lg:border-none lg:w-auto lg:text-white lg:text-center">PELAYANAN
+                        class="relative inline-block w-full py-3 text-xs font-semibold text-green-700 border-b lg:py-5 lg:py-0 lg:border-none lg:w-auto lg:text-white lg:text-center"> STANDAR PELAYANAN
                         <div class="float-right">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 20 20"
                                 fill="currentColor">
@@ -57,7 +57,7 @@
                         <div class="container flex flex-wrap justify-between mx-2 mx-auto">
                             <div class="w-full mb-8 text-white">
                                 <h2 class="px-4 py-8 text-2xl font-bold border-b border-opacity-25 border-indigo-light">
-                                    Pelayanan</h2>
+                                    Standar Pelayanan</h2>
                             </div>
 
                             <ul class="w-full px-4 sm:w-1/2 lg:w-1/4 lg:py-6 lg:pt-3">

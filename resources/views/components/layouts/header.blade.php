@@ -35,7 +35,7 @@
                 <img src="/assets/img/helmi.png" class="lg:w-[230px] w-[160px] lg:h-[300px]" alt="helmi">
             </div>
             <div class="grid hidden grid-cols-2 gap-7 lg:grid">
-                <div class="flex items-center col-span-1 md:justify-end sm:justify-start">
+                <a href='dokter&jadwal' class="flex items-center col-span-1 md:justify-end sm:justify-start">
                     <img src="https://medicity-eleventy.netlify.app/static/img/calendar1.svg" width="36" height="36" loading="lazy" alt="#" class="inline-block w-12 pr-3 opacity-50">
                     <h2 class="inline-block text-white lg:text-base">Jadwal Dokter.</h2>
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
@@ -43,9 +43,9 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                             d="M17 8l4 4m0 0l-4 4m4-4H3" />
                     </svg>
-                </div>
+                </a>
 
-                <div class="flex items-center col-span-1 md:justify-start sm:justify-start">
+                <a href='pengaduan' class="flex items-center col-span-1 md:justify-start sm:justify-start">
                     <img src="https://medicity-eleventy.netlify.app/static/img/messenger.svg" width="36" height="36" loading="lazy" alt="#" class="inline-block w-10 pr-3 opacity-50">
                     <h2 class="inline-block text-white lg:text-base">Pengaduan Online</h2>
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
@@ -53,7 +53,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                             d="M17 8l4 4m0 0l-4 4m4-4H3" />
                     </svg>
-                </div>
+                </a>
             </div>
         </div>
     </div>
